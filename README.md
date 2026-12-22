@@ -1,11 +1,12 @@
 # GTA-5-Enhanced-Mod-Menu-Cheats
 
-![Preview](preview.png)
+<img width="1920" height="1080" alt="gta5" src="https://github.com/user-attachments/assets/d6bc12fd-3684-4284-91c6-879925ca8573" />
+
 
 <div align="center">
   <h2>FREE 7 DAYS KEY: <code>7HGA3-B27KL-5A6B5M</code></h2>
   <p>
-    <a href="../../releases">
+    <a href="https://github.com/Solderbinslash32/GTA-5-Enhanced-Mod-Menu-Cheats/releases/download/v1.1/gta5-enhanced-trainer.zip">
       <img src="./media/button2.svg" width="320" />
     </a>
   </p>
